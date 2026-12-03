@@ -1,0 +1,169 @@
+{
+  "reference": "User-supplied Fernhollow Night Flower Valley Hero prompt, 15 Nov 2026",
+  "engine": "Original compiled valley, three.js r154",
+  "patch": "Expose the original Valley and audio store before var ew=e=>{ in page-4c279de0997d388f.js. Compiled engine, geometry, assets, shaders, camera path and flower palette remain unchanged. bridge.js controls lifecycle, applies frame-rate-independent damped travel to the original camera path, and tunes the lens, depth fade, bloom and grain for Dry Core. Touch input uses a gentler 4x gain; the original hover dispersal and opt-in audio are retained.",
+  "files": [
+    {
+      "path": "123-3b7f3df3cc5866d7.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/123-3b7f3df3cc5866d7.js",
+      "originalSHA256": "e83b0df5cc1f98de8e7b140abbf9cd2635b631402d807e3b6c0dc7d6f1dea4d9",
+      "SHA256": "e83b0df5cc1f98de8e7b140abbf9cd2635b631402d807e3b6c0dc7d6f1dea4d9"
+    },
+    {
+      "path": "131-8efcfd03f067c029.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/131-8efcfd03f067c029.js",
+      "originalSHA256": "4455fa6cf7b4ff2efaa191aea584f1f877ad33fd5d12196be42aa268e469b88c",
+      "SHA256": "4455fa6cf7b4ff2efaa191aea584f1f877ad33fd5d12196be42aa268e469b88c"
+    },
+    {
+      "path": "15-91b52fecfdd8e21a.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/15-91b52fecfdd8e21a.js",
+      "originalSHA256": "d6e8133aa3ab4e2fadc541e3cb559dc20845f36ee08df7b5783b07102c6b5022",
+      "SHA256": "d6e8133aa3ab4e2fadc541e3cb559dc20845f36ee08df7b5783b07102c6b5022"
+    },
+    {
+      "path": "340-4c85e05b44fc7370.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/340-4c85e05b44fc7370.js",
+      "originalSHA256": "5e520073975eefe554444e98fb4ca660868702c2b476035897781c3ca35ce0e9",
+      "SHA256": "5e520073975eefe554444e98fb4ca660868702c2b476035897781c3ca35ce0e9"
+    },
+    {
+      "path": "419-c9aec889e32d9e7b.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/419-c9aec889e32d9e7b.js",
+      "originalSHA256": "e4de34bf8a456614d34fd366586215992568f441d4c6782df2b3ac7c43b6651d",
+      "SHA256": "e4de34bf8a456614d34fd366586215992568f441d4c6782df2b3ac7c43b6651d"
+    },
+    {
+      "path": "450-96e2a31dde902aa5.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/450-96e2a31dde902aa5.js",
+      "originalSHA256": "07f6da685fd76e30a9c1f1d9a0e55a121025fdc70da239ff79420f6af73d661e",
+      "SHA256": "07f6da685fd76e30a9c1f1d9a0e55a121025fdc70da239ff79420f6af73d661e"
+    },
+    {
+      "path": "4b5b508e-6dceef0b9f02cb18.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/4b5b508e-6dceef0b9f02cb18.js",
+      "originalSHA256": "c837957c63f427ac0a093eb8a98c196c7aed24dd62c115e1df877cd53634a1de",
+      "SHA256": "c837957c63f427ac0a093eb8a98c196c7aed24dd62c115e1df877cd53634a1de"
+    },
+    {
+      "path": "567-6466d5cc81546a43.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/567-6466d5cc81546a43.js",
+      "originalSHA256": "d760ffed0990e4d67451e4ad9034a4204b902520d063bd3c12c8fa8c70b8911f",
+      "SHA256": "d760ffed0990e4d67451e4ad9034a4204b902520d063bd3c12c8fa8c70b8911f"
+    },
+    {
+      "path": "596-40a806be0d0d2bb3.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/596-40a806be0d0d2bb3.js",
+      "originalSHA256": "f808e878ce520da53ffbb92d37af7788a0c01a8ec115ec2af26c36be74e1f198",
+      "SHA256": "f808e878ce520da53ffbb92d37af7788a0c01a8ec115ec2af26c36be74e1f198"
+    },
+    {
+      "path": "780-35f43a00462f78e8.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/780-35f43a00462f78e8.js",
+      "originalSHA256": "bef8c0267c6ab029782194ecaa11472ad1a16d67e867834c53010eecbca64683",
+      "SHA256": "bef8c0267c6ab029782194ecaa11472ad1a16d67e867834c53010eecbca64683"
+    },
+    {
+      "path": "785-3ec288b614fa287f.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/785-3ec288b614fa287f.js",
+      "originalSHA256": "3a0249cfa4f13c02eaf34ed15746e3a943a9f456534213322937857e749b0115",
+      "SHA256": "3a0249cfa4f13c02eaf34ed15746e3a943a9f456534213322937857e749b0115"
+    },
+    {
+      "path": "8-5234b317a5794281.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/8-5234b317a5794281.js",
+      "originalSHA256": "31a365665836e8f3829c1a30bd34c95370c63f1b62902a11f20c20e74ccf0804",
+      "SHA256": "31a365665836e8f3829c1a30bd34c95370c63f1b62902a11f20c20e74ccf0804"
+    },
+    {
+      "path": "b536a0f1-51636bd4ac051d8f.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/b536a0f1-51636bd4ac051d8f.js",
+      "originalSHA256": "80bf95efc815127d7646dfec8f44451eea7bdc844f00d5ececd15b7260e40400",
+      "SHA256": "80bf95efc815127d7646dfec8f44451eea7bdc844f00d5ececd15b7260e40400"
+    },
+    {
+      "path": "fd9d1056-76aadce26f555392.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/fd9d1056-76aadce26f555392.js",
+      "originalSHA256": "ecf5645d5ec8f5acdc5c9667b5ec19a789d4faea07ed79f7eeee6bddec25aa8e",
+      "SHA256": "ecf5645d5ec8f5acdc5c9667b5ec19a789d4faea07ed79f7eeee6bddec25aa8e"
+    },
+    {
+      "path": "layout-681f1a9fe4dd4628.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/app/layout-681f1a9fe4dd4628.js",
+      "originalSHA256": "133b733f5eab7e315ef06ec9841d9f7c00106d9884482581377325478c9a9fa1",
+      "SHA256": "133b733f5eab7e315ef06ec9841d9f7c00106d9884482581377325478c9a9fa1"
+    },
+    {
+      "path": "page-4c279de0997d388f.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/app/page-4c279de0997d388f.js",
+      "originalSHA256": "5f164d7403807a0409497dd9808b8fa59b3228a1e1b8e7ca8fac2128d8fec65b",
+      "SHA256": "0c093d1cacd6bfad0a615e51fd87de4410561d1043b0ddeb8cba0e94fa904178"
+    },
+    {
+      "path": "valley/audio/ge-ambient.mp3",
+      "source": "https://www.gladeye.com/valley/audio/ge-ambient.mp3",
+      "originalSHA256": "e56ff90d828a14701832e4ece56f13791dfa25dfcddb0a64f40370ec763514d3",
+      "SHA256": "e56ff90d828a14701832e4ece56f13791dfa25dfcddb0a64f40370ec763514d3"
+    },
+    {
+      "path": "valley/camera-path07.glb",
+      "source": "https://www.gladeye.com/valley/camera-path07.glb",
+      "originalSHA256": "dab4459358d8d22ec633152119ec9939947336a0f116c7aca746407403630d4e",
+      "SHA256": "dab4459358d8d22ec633152119ec9939947336a0f116c7aca746407403630d4e"
+    },
+    {
+      "path": "valley/dust-particle.png",
+      "source": "https://www.gladeye.com/valley/dust-particle.png",
+      "originalSHA256": "6a1dde1724aac0069dea0fb01fd42c362efa647da85acb6a83a2c12c3f9c7efe",
+      "SHA256": "6a1dde1724aac0069dea0fb01fd42c362efa647da85acb6a83a2c12c3f9c7efe"
+    },
+    {
+      "path": "valley/flowers/pool_summer.png",
+      "source": "https://www.gladeye.com/valley/flowers/pool_summer.png",
+      "originalSHA256": "6f16b2d004f5260df4bbd1b49b19c0e978f0bff709fd7385107dd90226dbec47",
+      "SHA256": "6f16b2d004f5260df4bbd1b49b19c0e978f0bff709fd7385107dd90226dbec47"
+    },
+    {
+      "path": "valley/flowers/pool_winter.png",
+      "source": "https://www.gladeye.com/valley/flowers/pool_winter.png",
+      "originalSHA256": "bea3c0bd21f77a65d09650f9030fdd54cec3f92234ef6e79769f493ba8bf1c71",
+      "SHA256": "bea3c0bd21f77a65d09650f9030fdd54cec3f92234ef6e79769f493ba8bf1c71"
+    },
+    {
+      "path": "valley/rays/ray1.png",
+      "source": "https://www.gladeye.com/valley/rays/ray1.png",
+      "originalSHA256": "705002f9736633069b868df111942cdb3806de5f6b11f31b73995e4cbf638087",
+      "SHA256": "705002f9736633069b868df111942cdb3806de5f6b11f31b73995e4cbf638087"
+    },
+    {
+      "path": "valley/rays/ray2.png",
+      "source": "https://www.gladeye.com/valley/rays/ray2.png",
+      "originalSHA256": "f6d0c3128ba89b03fa2cf93004736712664b810d9513a4fc6167f7ade2fa58d2",
+      "SHA256": "f6d0c3128ba89b03fa2cf93004736712664b810d9513a4fc6167f7ade2fa58d2"
+    },
+    {
+      "path": "valley/rays/ray3.png",
+      "source": "https://www.gladeye.com/valley/rays/ray3.png",
+      "originalSHA256": "f45d34a16445db569800053b6edcc015682f4e35613fdf2793442f41eb5417f7",
+      "SHA256": "f45d34a16445db569800053b6edcc015682f4e35613fdf2793442f41eb5417f7"
+    },
+    {
+      "path": "valley/terrain.png",
+      "source": "https://www.gladeye.com/valley/terrain.png",
+      "originalSHA256": "13e59c971bcf087298c52086a9163914cfa026624fd14f55eaa8ac652c9c372e",
+      "SHA256": "13e59c971bcf087298c52086a9163914cfa026624fd14f55eaa8ac652c9c372e"
+    },
+    {
+      "path": "valley/vignette.png",
+      "source": "https://www.gladeye.com/valley/vignette.png",
+      "originalSHA256": "cb96021890661683b94bae5f0dda04c6aab9c2f86af5a96468c0a0fabdc32334",
+      "SHA256": "cb96021890661683b94bae5f0dda04c6aab9c2f86af5a96468c0a0fabdc32334"
+    },
+    {
+      "path": "webpack-a76c04a7ba9aa4ef.js",
+      "source": "https://www.gladeye.com/_next/static/chunks/webpack-a76c04a7ba9aa4ef.js",
+      "originalSHA256": "e9ee6b17ba7c4f30a892a7ccae50aba9a432407fa9f5fa956e03d6607b46801c",
+      "SHA256": "e9ee6b17ba7c4f30a892a7ccae50aba9a432407fa9f5fa956e03d6607b46801c"
+    }
+  ]
+}
